@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import Base from '../layouts/Base.astro';
 import AppShot from './AppShot.astro';
 import StoreBadges from './StoreBadges.astro';
-import { haruboxHref, haruboxName, href, sheltieLinks, ui, type Lang } from '../i18n';
+import { cockatooLinks, haruboxHref, haruboxLinks, haruboxName, href, sheltieLinks, ui, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
@@ -94,7 +94,9 @@ const haruboxShot = existsSync(`public/assets/harubox/${lang}-transcript.webp`) 
             </div>
           </div>
           <p class="lead">{t.cockatoo.lead}</p>
-          <p class="muted">{t.soon}</p>
+          <div class="actions store">
+            <a class="btn" href={cockatooLinks(lang).appStore} target="_blank" rel="noreferrer">App Store ↗</a>
+          </div>
           <a class="arrow-link" href={href('cockatoo', lang)}>{t.more}</a>
         </div>
         <div class="feature-visual">
@@ -115,7 +117,9 @@ const haruboxShot = existsSync(`public/assets/harubox/${lang}-transcript.webp`) 
             </div>
           </div>
           <p class="lead">{t.harubox.lead}</p>
-          <p class="muted">{t.soon}</p>
+          <div class="actions store">
+            <a class="btn" href={haruboxLinks(lang).appStore} target="_blank" rel="noreferrer">App Store ↗</a>
+          </div>
           <a class="arrow-link" href={haruboxHref('product', lang)}>{t.more}</a>
         </div>
         {

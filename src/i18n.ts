@@ -29,16 +29,27 @@ export function sheltieLinks(lang: Lang) {
   };
 }
 
-// Cockatoo (AI English conversation app) is not on the App Store yet: the link is empty, and
-// the product page draws the App Store button only when it has a value.
-export function cockatooLinks(_lang: CockatooLang) {
-  return { appStore: '' };
+const HARUBOX_APP_STORE_COUNTRY: Record<HaruboxLang, string> = {
+  ko: 'kr/',
+  ja: 'jp/',
+  en: 'us/',
+  'zh-Hant': 'tw/',
+  de: 'de/',
+  es: 'es/',
+  fr: 'fr/',
+  'pt-BR': 'br/',
+};
+
+export function cockatooLinks(lang: CockatooLang) {
+  return {
+    appStore: `https://apps.apple.com/${HARUBOX_APP_STORE_COUNTRY[lang]}app/id6838045840?ct=website-${lang}&mt=8`,
+  };
 }
 
-// Harubox is in App Store review: the link is empty until it is approved, and the product page
-// draws the App Store button only when it has a value.
-export function haruboxLinks(_lang: HaruboxLang) {
-  return { appStore: '' };
+export function haruboxLinks(lang: HaruboxLang) {
+  return {
+    appStore: `https://apps.apple.com/${HARUBOX_APP_STORE_COUNTRY[lang]}app/id6837930147?ct=website-${lang}&mt=8`,
+  };
 }
 
 const PREFIX: Record<Lang, string> = { ko: '', en: '/en', ja: '/ja', 'zh-Hant': '/zh-Hant' };
