@@ -24,12 +24,38 @@ const peaklyLead = 'cardLead' in t.peakly ? t.peakly.cardLead : t.peakly.lead;
 const sheltieLead = 'cardLead' in t.sheltie ? t.sheltie.cardLead : t.sheltie.lead;
 const sheltieNote = 'cardNote' in t.sheltie ? t.sheltie.cardNote : undefined;
 const haruboxShot = existsSync(`public/assets/harubox/${lang}-transcript.webp`) ? `/assets/harubox/${lang}-transcript.webp` : undefined;
+const cockatooName = lang === 'ko' ? '코카투' : 'Cockatoo';
+const heroApps = [
+  { id: 'peakly', icon: '/assets/peakly-icon.webp', name: ui[lang].appName, tagline: t.peakly.tagline },
+  { id: 'sheltie', icon: '/assets/sheltie-icon.webp', name: 'Sheltie', tagline: t.sheltie.tagline },
+  { id: 'cockatoo', icon: '/assets/cockatoo-icon.webp', name: cockatooName, tagline: t.cockatoo.tagline },
+  { id: 'harubox', icon: '/assets/harubox-icon.webp', name: haruboxName(lang), tagline: t.harubox.tagline },
+];
 ---
 
 <Base lang={lang} page="home" title={t.title} description={t.description}>
-  <h1 class="sr-only">Hyperfocus Lab</h1>
+  <section class="home-hero">
+    <div class="wrap">
+      <span class="label">HYPERFOCUS LAB</span>
+      <h1 class="home-hero-title">{t.heroTitle}</h1>
+      <p class="lead">{t.heroLead}</p>
+      <div class="home-hero-apps">
+        {
+          heroApps.map((app) => (
+            <a class="home-hero-app" href={`#${app.id}`}>
+              <img src={app.icon} alt="" width="44" height="44" />
+              <div>
+                <strong>{app.name}</strong>
+                <span>{app.tagline}</span>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
 
-  <section class="section home-product">
+  <section id="peakly" class="section home-product">
     <div class="wrap">
       <div class="feature-row">
         <div class="feature-copy">
@@ -56,7 +82,7 @@ const haruboxShot = existsSync(`public/assets/harubox/${lang}-transcript.webp`) 
     </div>
   </section>
 
-  <section class="section home-product">
+  <section id="sheltie" class="section home-product">
     <div class="wrap">
       <div class="feature-row flip">
         <div class="feature-copy">
@@ -82,7 +108,7 @@ const haruboxShot = existsSync(`public/assets/harubox/${lang}-transcript.webp`) 
       </div>
     </div>
   </section>
-  <section class="section home-product">
+  <section id="cockatoo" class="section home-product">
     <div class="wrap">
       <div class="feature-row">
         <div class="feature-copy">
@@ -105,7 +131,7 @@ const haruboxShot = existsSync(`public/assets/harubox/${lang}-transcript.webp`) 
       </div>
     </div>
   </section>
-  <section class="section home-product">
+  <section id="harubox" class="section home-product">
     <div class="wrap">
       <div class="feature-row flip">
         <div class="feature-copy">
