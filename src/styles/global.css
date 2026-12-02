@@ -1191,3 +1191,16 @@ main > .section:first-child {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+.home-product {
+  padding-block: clamp(56px, 7vw, 88px);
+  scroll-margin-top: 64px;
+}
+
+main > .home-product:first-of-type {
+  padding-top: clamp(36px, 4.5vw, 56px);
+}
+
+.home-product .device {
+  width: min(100%, 296px);
+}
