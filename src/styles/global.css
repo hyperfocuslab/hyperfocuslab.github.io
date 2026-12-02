@@ -1207,7 +1207,7 @@ main > .section:first-child {
   line-height: 1.18;
   letter-spacing: -0.03em;
   text-wrap: balance;
-  max-width: 18em;
+  max-width: 14em;
   margin-bottom: 16px;
 }
 
