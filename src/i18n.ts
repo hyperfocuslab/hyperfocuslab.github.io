@@ -537,7 +537,7 @@ export const ui = {
         ],
         agentsLabel: '지원 에이전트',
         agents: 'Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Grok · GitHub Copilot CLI · Cursor Agent · Amp',
-        requirements: 'Claude Code나 Codex를 돌리는 Mac이나 Windows PC, 그리고 Tailscale만 있으면 됩니다. 승인과 질문 답은 평소 쓰던 터미널에서 그대로 동작합니다. 실시간 터미널, 폰에서 메시지 보내기와 새 작업 시작, 다른 에이전트는 herdr-core로 돌릴 때 쓸 수 있습니다. 설치는 명령 한 줄을 붙여 넣고 QR을 찍으면 완료됩니다.',
+        requirements: 'Claude Code나 Codex를 돌리는 Mac이나 Windows PC, 그리고 Tailscale만 있으면 됩니다. 평소 쓰던 터미널의 승인과 질문 답, 폰에서 시작하는 Claude Code·Codex·Antigravity 새 세션과 메시지는 herdr-core 없이 동작합니다. 실시간 터미널 화면과 키 입력, 그 외 에이전트를 폰에서 새로 시작할 때만 herdr-core가 필요합니다. 설치는 명령 한 줄을 붙여 넣고 QR을 찍으면 완료됩니다.',
         android: {
           button: 'Android 테스트 참여',
           label: 'Android 비공개 테스트',
@@ -670,7 +670,7 @@ export const ui = {
         ],
         agentsLabel: 'Supported agents',
         agents: 'Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Grok · GitHub Copilot CLI · Cursor Agent · Amp',
-        requirements: 'A Mac or Windows PC running Claude Code or Codex, plus Tailscale. Approvals and questions work from any terminal; the live terminal, sending messages, new tasks from your phone and the other agents need herdr-core. Setup is one command on the computer and a QR scan.',
+        requirements: 'A Mac or Windows PC running Claude Code or Codex, plus Tailscale. Approvals and questions work from any terminal, and you can start and message Claude Code, Codex or Antigravity sessions from your phone without herdr-core. Only the live terminal screen, key input and starting other agents from your phone need herdr-core. Setup is one command on the computer and a QR scan.',
         android: {
           button: 'Join the Android test',
           label: 'Android closed test',
@@ -800,7 +800,7 @@ export const ui = {
         ],
         agentsLabel: '対応エージェント',
         agents: 'Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Grok · GitHub Copilot CLI · Cursor Agent · Amp',
-        requirements: 'Claude CodeかCodexを動かしているMacまたはWindows PCと、Tailscaleがあれば使えます。承認と質問への回答は、いつものターミナルのままで動きます。リアルタイムのターミナル、メッセージ送信、スマートフォンからの新しい作業、ほかのエージェントにはherdr-coreが必要です。セットアップは、PCにコマンドを1行貼り付けてQRコードを読み取るだけです。',
+        requirements: 'Claude CodeかCodexを動かしているMacまたはWindows PCと、Tailscaleがあれば使えます。いつものターミナルでの承認と質問への回答、スマートフォンからのClaude Code・Codex・Antigravityのセッション開始とメッセージ送信は、herdr-coreなしで動きます。herdr-coreが必要なのは、リアルタイムのターミナル画面とキー入力、それ以外のエージェントをスマートフォンから新しく開始することだけです。セットアップは、PCにコマンドを1行貼り付けてQRコードを読み取るだけです。',
         android: {
           button: 'Androidテストに参加',
           label: 'Androidクローズドテスト',
@@ -928,7 +928,7 @@ export const ui = {
         ],
         agentsLabel: '支援的代理',
         agents: 'Claude Code · Codex · Gemini CLI · Qwen Code · OpenCode · Grok · GitHub Copilot CLI · Cursor Agent · Amp',
-        requirements: '只要有執行 Claude Code 或 Codex 的 Mac 或 Windows PC，再加上 Tailscale 就能使用。核准與回答問題可直接在原本的終端機運作；即時終端機、傳送訊息、從手機開始新工作，以及其他代理，都需要 herdr-core。設定只要在電腦貼上一行指令，再掃描 QR 碼。',
+        requirements: '只要有執行 Claude Code 或 Codex 的 Mac 或 Windows PC，再加上 Tailscale 就能使用。核准與回答問題可直接在原本的終端機運作，從手機開始 Claude Code、Codex 或 Antigravity 新工作階段並傳送訊息也不需要 herdr-core；只有即時終端機畫面、按鍵輸入，以及從手機開始其他代理的新工作階段，才需要 herdr-core。設定只要在電腦貼上一行指令，再掃描 QR 碼。',
         android: {
           button: '參加 Android 測試',
           label: 'Android 封閉測試',
